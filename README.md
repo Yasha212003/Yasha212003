@@ -1,4 +1,4 @@
-# 💫 About Me:
+# About Me:
 I’m currently working on<br>Data Science projects involving real-world analytics and visualization<br><br>I’m looking to collaborate on<br>Open-source data science, analytics, and visualization projects, UI/UX<br><br>I’m looking for help with<br>Building impactful data projects and improving my analytical skills<br><br>I’m currently learning<br>Data Visualization, Power BI, Natural Language Processing (NLP), and core data science fundamentals<br><br>Ask me about<br>Python, data analysis, visualization, and turning messy data into insights<br><br>Fun fact<br>I enjoy blending creativity with data to build visuals that tell meaningful stories
 
 
